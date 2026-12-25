@@ -59,7 +59,7 @@ Set `ANTHROPIC_MODEL=claude-opus-5-6` to test Opus instead of the default `claud
 
 ## 3. Add `@wanapis/mcp` to Claude Code (Video, Image, Cost Estimation & Zero-Login Onboarding)
 
-Give Claude Code access to 170+ models — including Seedance, Kling, GPT Image 2, Seedream, and MiniMax H3 — with pre-flight cost estimation (`wanapis_estimate_cost`):
+Give Claude Code access to live models — including Muse Video 2, Seedance, Kling, GPT Image 2, Seedream, and MiniMax H3 — with pre-flight cost estimation (`wanapis_estimate_cost`):
 
 ```bash
 claude mcp add wanapis -- npx -y --package=@wanapis/mcp@0.3.1 wanapis-mcp
@@ -85,3 +85,5 @@ node --test test/validate.mjs
 ## License
 
 MIT
+
+Disclosure: Maintained by the WanAPI team ([wanapi.ai](https://wanapi.ai)).
